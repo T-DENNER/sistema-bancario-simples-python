@@ -1,5 +1,4 @@
-#
-Sistema Bancário Simples
+# Sistema Bancário Simples
 
 Sistema bancário em Python, executado no terminal, com depósito, saque e extrato, aplicando regras de negócio e validações.
 
