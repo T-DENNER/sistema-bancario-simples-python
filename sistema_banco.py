@@ -47,7 +47,7 @@ def ver_extrato():
 
 def menu():
     while True:
-        print("======== Banco dos Lisos ========")
+        print("======== Sistema Bancário ========")
         print("1 - Depositar")
         print("2 - Sacar")
         print("3 - Extrato")
